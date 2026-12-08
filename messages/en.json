@@ -1,0 +1,312 @@
+{
+  "meta": {
+    "title": "QR code generator: free, no sign-up",
+    "description": "Create QR codes for links, Wi-Fi, contacts and more. Free static QR codes that never expire, with no sign-up and no tracking."
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "home": "Home",
+    "tools": "QR tools",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "This page does not exist or has moved.",
+    "backHome": "Back to the generator"
+  },
+  "home": {
+    "h1": "Create a QR code. Make it smarter.",
+    "sub": "Free QR codes for links, Wi-Fi, contacts and more. No sign-up, no expiry, no tracking added to your code.",
+    "whyTitle": "Free static QR codes, done properly",
+    "why": [
+      {
+        "t": "Works without us",
+        "d": "A static code stores your content directly. It keeps working even if this site disappears."
+      },
+      {
+        "t": "Made in your browser",
+        "d": "What you type is turned into a QR code on your device. We do not upload it."
+      },
+      {
+        "t": "Print-ready",
+        "d": "Download SVG for sharp printing at any size, or PNG up to 4096 px."
+      }
+    ],
+    "soonTitle": "Smart QR codes are in development",
+    "soonBody": "Editable destinations, scan statistics and instant scan notifications are being built. They are not available yet, and static codes will always stay free.",
+    "toolsTitle": "Popular QR tools"
+  },
+  "gen": {
+    "typeLabel": "What should the QR code open?",
+    "types": {
+      "url": "Website",
+      "text": "Text",
+      "email": "Email",
+      "phone": "Phone",
+      "sms": "SMS",
+      "wifi": "Wi-Fi",
+      "vcard": "Contact",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "tiktok": "TikTok",
+      "youtube": "YouTube",
+      "linkedin": "LinkedIn",
+      "telegram": "Telegram",
+      "location": "Location",
+      "event": "Calendar event"
+    },
+    "fields": {
+      "url": "Website address",
+      "text": "Text",
+      "to": "Email address",
+      "subject": "Subject",
+      "body": "Message",
+      "phone": "Phone number",
+      "message": "Message",
+      "ssid": "Network name",
+      "security": "Security",
+      "password": "Password",
+      "hidden": "Hidden network",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "org": "Company",
+      "title": "Job title",
+      "email": "Email",
+      "website": "Website",
+      "address": "Address",
+      "profile": "Profile link or username",
+      "lat": "Latitude",
+      "lng": "Longitude",
+      "summary": "Event title",
+      "start": "Starts",
+      "end": "Ends",
+      "location": "Place",
+      "description": "Description"
+    },
+    "security": {
+      "WPA": "WPA / WPA2 / WPA3",
+      "WEP": "WEP",
+      "nopass": "No password"
+    },
+    "placeholders": {
+      "url": "example.com/menu",
+      "phone": "+30 210 123 4567",
+      "profile": "@username"
+    },
+    "errors": {
+      "empty": "Enter something to encode.",
+      "invalid_url": "This does not look like a valid web address.",
+      "unsafe_scheme": "Only http and https links are allowed.",
+      "invalid_email": "Enter a valid email address.",
+      "invalid_phone": "Enter a phone number with 4 to 15 digits, optionally starting with +.",
+      "empty_ssid": "Enter the network name.",
+      "empty_password": "Enter the password, or choose No password.",
+      "empty_name": "Enter a first name.",
+      "wrong_domain": "This link is not from the selected network.",
+      "invalid_handle": "Use letters, numbers, dots, dashes or underscores.",
+      "invalid_coordinates": "Enter latitude (-90 to 90) and longitude (-180 to 180).",
+      "empty_title": "Enter an event title.",
+      "invalid_range": "Enter valid start and end times, with the end after the start."
+    },
+    "preview": "Your QR code",
+    "previewEmpty": "Fill in the form to see your QR code.",
+    "previewAlt": "QR code preview",
+    "design": {
+      "title": "Design",
+      "templates": "Styles",
+      "tpl": {
+        "classic": "Classic",
+        "soft": "Soft",
+        "dots": "Dots",
+        "ink": "Ink"
+      },
+      "fg": "QR colour",
+      "bg": "Background",
+      "transparent": "Transparent background",
+      "dotStyle": "Dot shape",
+      "cornerStyle": "Corner shape",
+      "dot": {
+        "square": "Square",
+        "rounded": "Rounded",
+        "dots": "Round"
+      },
+      "corner": {
+        "square": "Square",
+        "rounded": "Rounded",
+        "dot": "Round"
+      },
+      "margin": "Quiet zone (modules)",
+      "ecc": "Error correction",
+      "eccHint": {
+        "L": "L: 7% recoverable",
+        "M": "M: 15% recoverable",
+        "Q": "Q: 25% recoverable",
+        "H": "H: 30% recoverable"
+      },
+      "logo": "Logo",
+      "logoUpload": "Upload logo (PNG, JPEG or WebP, up to 200 KB)",
+      "logoRemove": "Remove logo",
+      "logoSize": "Logo size",
+      "logoTooBig": "The logo must be 200 KB or smaller.",
+      "logoBadType": "Use a PNG, JPEG or WebP image.",
+      "logoEcc": "With a logo, error correction is set to H automatically.",
+      "frame": "Frame",
+      "frameNone": "No frame",
+      "frameBox": "Box",
+      "frameText": "Frame text",
+      "reset": "Reset design"
+    },
+    "warnings": {
+      "title": "This may be hard to scan",
+      "low_contrast": "Colour and background are too similar. Use a much darker QR on a light background.",
+      "inverted": "A light QR on a dark background is not read by every scanner. Test it before printing.",
+      "transparent_bg": "A transparent background depends on what is behind the code. Make sure it stays light and plain.",
+      "big_logo": "The logo is large. Keep it at 25% or less.",
+      "logo_low_ecc": "Error correction is raised to H to make room for the logo.",
+      "small_margin": "A quiet zone under 4 modules can stop some scanners from reading the code.",
+      "long_payload": "A lot of content makes a dense code. Shorten it or print it larger."
+    },
+    "download": {
+      "title": "Download",
+      "size": "PNG size",
+      "png": "Download PNG",
+      "svg": "Download SVG",
+      "svgHint": "SVG is best for print.",
+      "failed": "The file could not be created. Try again.",
+      "pending": "PDF and JPEG export are coming later."
+    }
+  },
+  "tools": {
+    "generator": {
+      "nav": "QR code generator",
+      "metaTitle": "QR code generator: free, no sign-up",
+      "metaDescription": "Make a free QR code for any link or text. Change colours, add a logo and download PNG or SVG. No account needed.",
+      "h1": "Free QR code generator",
+      "intro": "Paste a link or type your text, style the code and download it. Nothing is stored on a server and the code never expires.",
+      "stepsTitle": "How to make a QR code",
+      "steps": [
+        "Choose what the code should open and fill in the details.",
+        "Pick colours and a shape, and add a logo if you want one.",
+        "Download SVG for print or PNG for screens, then test it with your phone."
+      ],
+      "useTitle": "What people use it for",
+      "uses": [
+        "Link a poster or flyer to a web page",
+        "Put a menu or price list on a table card",
+        "Share a profile or booking link on a business card"
+      ],
+      "faqTitle": "Questions",
+      "faq": [
+        {
+          "q": "Is the QR code really free?",
+          "a": "Yes. Static QR codes are free to create and download, and they have no expiry date."
+        },
+        {
+          "q": "Does the code stop working if you shut down?",
+          "a": "No. A static code holds your link or text directly, so it does not depend on our servers."
+        },
+        {
+          "q": "Can I change the link later?",
+          "a": "Not with a static code. Changing a printed code's destination needs a dynamic code, which we are still building."
+        }
+      ]
+    },
+    "wifi": {
+      "nav": "Wi-Fi QR code",
+      "metaTitle": "Wi-Fi QR code generator: share your network",
+      "metaDescription": "Create a Wi-Fi QR code so guests join your network without typing the password. Free, private and made in your browser.",
+      "h1": "Wi-Fi QR code generator",
+      "intro": "Guests scan the code with their phone camera and connect. The password is only put into the code on your device.",
+      "stepsTitle": "How to make a Wi-Fi QR code",
+      "steps": [
+        "Enter the network name exactly as it appears on your router.",
+        "Choose the security type. Most home and office networks use WPA.",
+        "Download the code and print it for your reception, café or guest room."
+      ],
+      "useTitle": "Where a Wi-Fi code helps",
+      "uses": [
+        "Guest rooms and holiday rentals",
+        "Cafés and waiting rooms",
+        "Offices and meeting rooms"
+      ],
+      "faqTitle": "Questions",
+      "faq": [
+        {
+          "q": "Is my Wi-Fi password sent to your server?",
+          "a": "No. The code is generated in your browser. Anyone who scans or photographs the printed code can read the password, so only share it where that is acceptable."
+        },
+        {
+          "q": "Which security type should I choose?",
+          "a": "Choose WPA for most modern networks. Pick No password only for an open network."
+        },
+        {
+          "q": "Will it work on iPhone and Android?",
+          "a": "Current iPhone and Android camera apps can read Wi-Fi codes. Test with your own devices before printing many copies."
+        }
+      ]
+    },
+    "vcard": {
+      "nav": "Contact QR code",
+      "metaTitle": "vCard QR code generator: share a contact",
+      "metaDescription": "Turn your contact details into a QR code that saves to the phone's address book. Free vCard QR generator with no sign-up.",
+      "h1": "vCard QR code generator",
+      "intro": "Add your name, phone, email and company. When someone scans the code, their phone offers to save you as a contact.",
+      "stepsTitle": "How to make a contact QR code",
+      "steps": [
+        "Fill in the details you want to share. Only a first name is required.",
+        "Keep it short. Fewer details make a simpler code that scans faster.",
+        "Download the code and add it to a business card, badge or email signature."
+      ],
+      "useTitle": "Where a contact code helps",
+      "uses": [
+        "Business cards",
+        "Conference badges",
+        "Email signatures"
+      ],
+      "faqTitle": "Questions",
+      "faq": [
+        {
+          "q": "Can the contact be updated after printing?",
+          "a": "Not with a static vCard. The details are inside the code, so a change means printing a new one."
+        },
+        {
+          "q": "Why does a long contact make a dense code?",
+          "a": "Every character is stored in the code. Leave out fields you do not need so it stays easy to scan."
+        }
+      ]
+    },
+    "whatsapp": {
+      "nav": "WhatsApp QR code",
+      "metaTitle": "WhatsApp QR code generator: start a chat",
+      "metaDescription": "Make a QR code that opens a WhatsApp chat with your number and an optional first message. Free, with no sign-up.",
+      "h1": "WhatsApp QR code generator",
+      "intro": "Enter your number with the country code and, if you like, a ready-written first message. Scanning the code opens the chat.",
+      "stepsTitle": "How to make a WhatsApp QR code",
+      "steps": [
+        "Enter the number with the country code, for example +30 for Greece.",
+        "Add a first message if you want customers to start with a prepared text.",
+        "Download the code and place it on your shop window, flyer or packaging."
+      ],
+      "useTitle": "Where a WhatsApp code helps",
+      "uses": [
+        "Customer support and orders",
+        "Shop windows and flyers",
+        "Event and booking enquiries"
+      ],
+      "faqTitle": "Questions",
+      "faq": [
+        {
+          "q": "Does the number need a country code?",
+          "a": "Yes. Include it so the link opens the right chat from any country."
+        },
+        {
+          "q": "Is the code tied to a WhatsApp Business account?",
+          "a": "No. It opens a chat with the number you enter, for either a personal or a business account."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "note": "Draft pages: legal pages, sign-in and Smart QR codes are not available yet.",
+    "rights": "Placeholder brand name while the final one is chosen."
+  }
+}

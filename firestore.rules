@@ -1,0 +1,7 @@
+rules_version = '2';
+// Phase 1 placeholder: deny everything. Real rules arrive with Phase 2 (dynamic QR) and are tested in the emulator.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} { allow read, write: if false; }
+  }
+}
